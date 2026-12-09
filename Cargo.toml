@@ -1,0 +1,21 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-cms"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Backend CMS for Laravel for Rust: translatable pages and posts, categories, tags, comments, revisions, SEO metadata, media, menus and a sitemap command"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-cms"
+keywords = ["laravel", "cms", "blog", "sitemap", "i18n"]
+
+[lib]
+name = "laravel_rust_cms"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
