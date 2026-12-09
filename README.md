@@ -2,6 +2,10 @@
 
 # Laravel Rust CMS
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-cms?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cms/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-cms/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-cms/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-cms?style=flat-square)](LICENSE.md)
+
 A backend CMS for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - **Pages** (a parent/child tree) and **posts**, with translatable title, slug, body and excerpt, a status and a `published()` scope.
