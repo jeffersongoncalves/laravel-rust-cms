@@ -1,8 +1,8 @@
-use laravel::db::AnyTransaction;
+use laravel::db::Transaction;
 
 // The PHP package's eleven migrations (cms_ prefix) plus cms_media, which replaces
 // spatie/laravel-medialibrary's `media` table.
-pub async fn migrate(tx: &mut AnyTransaction<'_>) -> laravel::Result<()> {
+pub async fn migrate(tx: &mut Transaction<'_>) -> laravel::Result<()> {
     tx.schema()
         .create("cms_pages", |table| {
             table.id();
